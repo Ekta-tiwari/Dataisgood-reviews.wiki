@@ -1,5 +1,5 @@
 
-Data science is a field that is currently experiencing a high demand for skilled professionals, and Dataisgood is a company that is answering this call with its unique job-guaranteed data science program. This independent tech education company has taken up the challenge of revolutionizing the educational landscape with a comprehensive 12-month immersive course in data science.
+[Data Science](https://dataisgood.com/data-science/) is a field that is currently experiencing a high demand for skilled professionals, and Dataisgood is a company that is answering this call with its unique job-guaranteed data science program. This independent tech education company has taken up the challenge of revolutionizing the educational landscape with a comprehensive 12-month immersive course in data science.
 
 The curriculum of the program is meticulously designed to equip learners with the skills they need to make a significant impact in the technology industry. It covers modules such as Exploratory Data Analysis, Data Wrangling, Statistics and Hypothesis Testing, Advanced Machine Learning, Natural Language Processing, Introduction to Deep Learning, API Building Model Deployment, Tableau for Story Telling, and Big Data with Spark.
 
@@ -14,4 +14,4 @@ To gain more insights into the experience of learners and their successful caree
 Dataisgood's job-guaranteed data science program is a launchpad for tech aspirants to reach new heights in their careers. It stands as a testament to the company's commitment to bridging the skill gap in the tech industry and nurturing the next generation of data scientists.
 
 With Dataisgood, the future of tech education is here, and it is more accessible than ever. Interested individuals are encouraged to join Dataisgood today and take their first step towards a promising career in data science.
-Read more [dataisgood review](https://dataisgood.com/dataisgood-reviews/)
+Read more [Dataisgood review](https://dataisgood.com/dataisgood-reviews/)

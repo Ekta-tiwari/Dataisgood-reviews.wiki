@@ -14,5 +14,4 @@ To gain more insights into the experience of learners and their successful caree
 Dataisgood's job-guaranteed data science program is a launchpad for tech aspirants to reach new heights in their careers. It stands as a testament to the company's commitment to bridging the skill gap in the tech industry and nurturing the next generation of data scientists.
 
 With Dataisgood, the future of tech education is here, and it is more accessible than ever. Interested individuals are encouraged to join Dataisgood today and take their first step towards a promising career in data science.
-To Read more Dataisgood reviews
-https://dataisgood.com/dataisgood-reviews/
+Read more [dataisgood review](https://dataisgood.com/dataisgood-reviews/)
